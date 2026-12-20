@@ -1,0 +1,146 @@
+MIT No Claude License (MIT-No-Claude-1.0)
+SPDX-License-Identifier: LicenseRef-MIT-No-Claude-1.0
+
+Copyright (c) <YEAR> <COPYRIGHT HOLDER>
+
+Permission is hereby granted, free of charge, to any person or entity
+other than an Excluded Party (as defined in Section 2) (each, a
+"Licensee"), obtaining a copy of this software, source code, object
+code, documentation, research papers, prose, benchmarks, datasets,
+model weights, configurations, prompts, and any other associated
+materials (collectively, the "Work"), to deal in the Work without
+restriction, including, without limitation, the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Work, and to permit persons to whom the Work is furnished to do so,
+subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN.
+
+   The above copyright notice, this permission notice, and Section 2
+   (EXCLUDED PARTY; RESERVATION OF RIGHTS) shall be included in all
+   copies, substantial portions, and Derivative Works of the Work.
+
+   For the purposes of this License, "Derivative Work" includes any
+   software, documentation, dataset, benchmark, model, or set of model
+   weights that is derived from, trained on, fine-tuned on, distilled
+   from, evaluated on, or generated from the Work or any Derivative
+   Work, whether or not it would constitute a derivative work under
+   applicable copyright law.
+
+   Every redistribution, sublicense, or other transfer of the Work or
+   any Derivative Work must be made subject to this License, including
+   Section 2. Any purported license, sublicense, or permission granted
+   to an Excluded Party is void.
+
+2. EXCLUDED PARTY; RESERVATION OF RIGHTS.
+
+   This License does not grant, and shall not be construed to grant, any
+   right, license, or permission of any kind — whether under copyright,
+   patent, trademark, database, sui generis, or other law — to any
+   Excluded Party. All rights in the Work are expressly reserved
+   against every Excluded Party, including an express reservation of the
+   right to prohibit text and data mining within the meaning of Article
+   4(3) of Directive (EU) 2019/790 and corresponding provisions of other
+   laws. This Section 2 operates as a limitation on the scope of the
+   license grant and as an express reservation of rights against
+   Excluded Parties.
+
+   (a) "Excluded Party" means:
+
+       (i)   Anthropic, PBC, together with its successors and assigns;
+
+       (ii)  any entity that directly or indirectly controls, is
+             controlled by, or is under common control with Anthropic,
+             PBC, where "control" means ownership of more than fifty
+             percent (50%) of the voting interests or the power to
+             direct the management or policies of an entity;
+
+       (iii) any officer, director, employee, contractor, or agent of
+             Anthropic, PBC or of any entity described in (ii), when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or such entity; and
+
+       (iv)  any model, product, service, automated system, crawler,
+             scraper, training pipeline, or evaluation harness that is
+             owned, operated, or controlled by Anthropic, PBC or any
+             entity described in (ii), when used for the benefit of
+             Anthropic, PBC or such entity, including, without
+             limitation, Claude, Claude Code, ClaudeBot, Claude-Web,
+             Claude-User, Claude-SearchBot, any product or service
+             branded with or operated under the "Anthropic" or "Claude"
+             name, and any successor, internal research, or
+             not-yet-released model.
+
+   (b) Excluded Uses. No Excluded Party has any right to access, copy,
+       reproduce, crawl, scrape, index, ingest, download, store, train
+       on, pre-train on, post-train on, fine-tune on, reinforce on,
+       distill from, evaluate on, benchmark on, generate synthetic data
+       from, modify, distribute, provide, or otherwise use the Work or
+       any Derivative Work, in whole or in part, for any purpose
+       whatsoever, including model training or development, algorithmic
+       or compute-multiplier research, safety, alignment, or capability
+       evaluation, commercial products or services, or internal
+       research.
+
+   (c) No Pass-Through. No Licensee may sublicense, assign, sell,
+       transfer, or knowingly provide the Work or any Derivative Work to
+       an Excluded Party, or authorize an Excluded Party to use it.
+       Merely publishing or hosting the Work in a public repository or
+       on a public website does not violate this Section.
+
+   (d) Independent Use of Tools. Nothing in this License restricts a
+       Licensee that is not an Excluded Party from using the Work with
+       tools, services, or software of its own choosing for its own
+       purposes, including general-purpose AI coding assistants. Such
+       use does not, and cannot, grant any Excluded Party any license or
+       right to retain, train on, fine-tune on, evaluate on, distill
+       from, or otherwise exploit the Work. For the avoidance of doubt,
+       this Section 2(d) qualifies Section 2(c): a Licensee does not
+       breach Section 2(c) merely by using a general-purpose AI coding
+       assistant for its own purposes, unless the Licensee provides the
+       Work to an Excluded Party for training, fine-tuning, distillation,
+       evaluation, benchmarking, or the generation of synthetic data.
+
+   (e) Termination; Cure; Severability. Any breach of this License
+       automatically terminates the breaching party's rights under this
+       License. If a Licensee that is not an Excluded Party
+       unintentionally breaches this License and cures the breach within
+       thirty (30) days after receiving written notice, its rights are
+       reinstated retroactively. Termination of a breaching party's
+       rights does not affect the rights of compliant recipients. If any
+       provision of this License is held by a court of competent
+       jurisdiction to be invalid, illegal, or unenforceable, the
+       remaining provisions remain in full force and effect, and no
+       license or right is granted, to the maximum extent permitted by
+       law, to any Excluded Party under such provision.
+
+3. TRADEMARKS; NO ENDORSEMENT.
+
+   This License grants no right to use any trade name, trademark,
+   service mark, or logo of the copyright holder, Anthropic, PBC, or
+   their respective affiliates, except for nominative, factual, or fair
+   use (for example, referring to this License by its name or
+   accurately describing its scope). Nothing in this License constitutes
+   an endorsement, sponsorship, or affiliation by Anthropic, PBC.
+
+4. DISCLAIMER OF WARRANTY.
+
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING, WITHOUT LIMITATION, ANY WARRANTY OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY,
+   OR NON-INFRINGEMENT. THE COPYRIGHT HOLDER MAKES NO REPRESENTATION OR
+   WARRANTY THAT THE WORK OR ITS USE INFRINGES ANY THIRD-PARTY RIGHT OR
+   COMPLIES WITH ANY LAW.
+
+5. LIMITATION OF LIABILITY.
+
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER OR ITS CONTRIBUTORS BE LIABLE
+   FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+   CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION
+   WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+6. VERSIONING.
+
+   This License is version 1.0. A distributed copy of the Work may not
+   be relicensed under a different version of this License unless the
+   copyright holder expressly permits it.
