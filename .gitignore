@@ -1,0 +1,24 @@
+.DS_Store
+node_modules/
+
+# Website dependencies and build output
+site/node_modules/
+site/docs/.vitepress/cache/
+site/docs/.vitepress/dist/
+
+# Website pages generated from the repository root by
+# site/scripts/sync-content.mjs. The root documents are the source of truth.
+site/docs/license/
+site/docs/exceptions/
+site/docs/faq.md
+site/docs/exceptions.md
+site/docs/compliance.md
+site/docs/changelog.md
+site/docs/project.md
+site/docs/zh-cn/license/
+site/docs/zh-cn/exceptions/
+site/docs/zh-cn/faq.md
+site/docs/zh-cn/exceptions.md
+site/docs/zh-cn/compliance.md
+site/docs/zh-cn/changelog.md
+site/docs/zh-cn/project.md

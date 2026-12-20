@@ -1,5 +1,53 @@
 # Changelog
 
+## 2.0 (Draft) — 2026-12-20
+
+Version 2.0 is a new generation of the license with a different restriction
+model. It is published as a draft specification for legal review.
+
+- Replaced the version 1.1 entity-exclusion model with a use-restriction
+  model: use with Claude requires prior written authorization from the
+  Copyright Holder; other AI systems are permitted.
+- Defined "Claude" to cover Claude-branded products, model families and
+  derivatives, Anthropic Claude APIs and developer services, desktop, web,
+  mobile, command-line, IDE, and browser applications, third-party
+  integrations that invoke Claude, hosted, self-hosted, embedded, and local
+  deployments, and internal, preview, experimental, unreleased, and successor
+  Claude models.
+- Defined "Use with Claude" to cover direct and indirect access, processing,
+  code generation, training, fine-tuning, evaluation, benchmarking,
+  embeddings, synthetic data, agentic workflows, and third-party integrations.
+- Added express provisions for all Claude products and channels, third-party
+  integrations, mixed AI tools, non-Claude AI systems, and the burden of
+  verifying that a tool does not invoke Claude.
+- Added a Written Authorization process under Section 8 and a separate
+  exception policy and grant template.
+- Removed the version 1.1 party-exclusion provisions and the 30-day cure
+  period as of right. Material breach terminates rights to the extent
+  permitted by law; reinstatement requires a written instrument from the
+  Copyright Holder.
+- Added definitions and provisions for Substantial Portion, Third-Party
+  Components, Other AI Systems, third-party components, outputs, AI-generated
+  materials, compliant recipients, assignment, no agency, construction, and
+  prior versions.
+- Added commercial-use provisions, including the rule that an Anthropic
+  subscription or enterprise agreement is not a Written Authorization.
+- Added a draft-status notice and a legal-review warning.
+- Updated the Chinese reference translation to match the English text.
+- Rewrote the English and Chinese READMEs, FAQs, and compliance guides for
+  the 2.0 restriction model.
+- Added EXCEPTIONS.md, EXCEPTIONS.zh-CN.md, EXCEPTION-GRANT-TEMPLATE.md,
+  NOTICE, and VERSION.
+- Archived the version 1.1 English and Chinese license texts under
+  `archive/1.1/`.
+- Added the official website source under `site/` and published it at
+  [mnc.moespark.dev](https://mnc.moespark.dev/).
+- New identifier: `LicenseRef-MIT-No-Claude-2.0`.
+
+Version 1.1 copies remain governed by version 1.1. Version 2.0 applies only
+to copies distributed under version 2.0 and does not retroactively alter
+version 1.1 rights.
+
 ## 1.1 — 2026-12-20
 
 Expanded the license from a short form into a complete instrument.

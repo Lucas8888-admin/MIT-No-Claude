@@ -1,0 +1,352 @@
+MIT No Claude License (MIT-No-Claude-1.1)
+SPDX-License-Identifier: LicenseRef-MIT-No-Claude-1.1
+
+Copyright (c) <YEAR> <COPYRIGHT HOLDER>
+
+PREAMBLE
+
+This License is a source-available license. It is not an open source license
+approved by the Open Source Initiative, and must not be described as one. It
+follows the permission structure of the MIT License and adds an exclusion for
+Anthropic, PBC and its Affiliates, personnel, and products.
+
+This License grants rights only to Licensees. An Excluded Party is not a
+Licensee, and nothing in this License grants any Excluded Party any right,
+license, or permission of any kind. Any use of the Work by an Excluded Party
+is outside the scope of this License.
+
+1. DEFINITIONS
+
+   1.1 "Affiliate" means, with respect to an entity, any other entity that
+       directly or indirectly controls, is controlled by, or is under common
+       control with that entity. "Control" means (a) ownership of more than
+       fifty percent (50%) of the voting interests of an entity, or (b) the
+       direct or indirect power to direct or materially influence the
+       management, policies, or operations of an entity, whether through
+       ownership, contract, or otherwise.
+
+   1.2 "Anthropic" means Anthropic, PBC, together with its successors and
+       assigns.
+
+   1.3 "Copyright Holder" means the person or entity identified in the
+       copyright notice above and any other copyright owner of the Work,
+       together with their successors and assigns.
+
+   1.4 "Derivative Work" means any software, source code, object code,
+       documentation, dataset, benchmark, model, set of model weights,
+       configuration, prompt, or other material that is derived from, based
+       on, trained on, fine-tuned on, distilled from, evaluated on,
+       benchmarked on, or generated from, in whole or in part, the Work or
+       any Derivative Work, whether or not it would constitute a derivative
+       work under applicable copyright law.
+
+   1.5 "Excluded Party" has the meaning given in Section 2.
+
+   1.6 "Licensee" means a person or entity that obtains a copy of the Work,
+       that is not an Excluded Party, and that accepts the terms of this
+       License.
+
+   1.7 "Work" means the software, source code, object code, documentation,
+       research papers, prose, benchmarks, datasets, model weights,
+       configurations, prompts, and other materials made available by the
+       Copyright Holder under this License, together with all copies,
+       modifications, and Derivative Works thereof.
+
+   1.8 "Redistribute" means to sell, resell, license, sublicense, distribute,
+       provide, or otherwise transfer a copy of the Work or any Derivative
+       Work to any other person or entity; "Redistribution" has a
+       corresponding meaning.
+
+   1.9 "TDM" means text and data mining, including the reproduction and
+       extraction of the Work or other subject matter for the purpose of
+       analyzing digital content, within the meaning of Article 4 of
+       Directive (EU) 2019/790 and corresponding provisions of other laws.
+
+2. EXCLUDED PARTIES
+
+   2.1 "Excluded Party" means:
+
+       (a) Anthropic;
+
+       (b) any Affiliate of Anthropic;
+
+       (c) any officer, director, employee, contractor, consultant, or agent
+           of Anthropic or of any Affiliate of Anthropic, when acting for, on
+           behalf of, or at the direction of Anthropic or such Affiliate; and
+
+       (d) any model, product, service, automated system, crawler, scraper,
+           training pipeline, evaluation harness, or other tool that is
+           owned, operated, or controlled by Anthropic or any Affiliate of
+           Anthropic, when used for the benefit of Anthropic or any Affiliate
+           of Anthropic, including without limitation Claude, Claude Code,
+           ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, any product
+           or service branded with or operated under the "Anthropic" or
+           "Claude" name, and any successor, internal research, or
+           not-yet-released model.
+
+   2.2 For the avoidance of doubt, an entity is an Affiliate of Anthropic if
+       it directly or indirectly controls Anthropic, is controlled by
+       Anthropic, or is under common control with Anthropic, as determined
+       under Section 1.1.
+
+   2.3 Whether a person or entity is an Excluded Party is determined as of
+       the time of the act in question. An entity that becomes an Excluded
+       Party after a lawful use is not retroactively deemed to have been an
+       Excluded Party with respect to that earlier use, but any continued use
+       after it becomes an Excluded Party is outside the scope of this
+       License.
+
+   2.4 Nothing in this License constitutes an endorsement, sponsorship, or
+       affiliation by Anthropic or any Affiliate of Anthropic.
+
+3. LICENSE GRANT
+
+   3.1 Subject to the terms and conditions of this License, the Copyright
+       Holder grants to each Licensee a worldwide, non-exclusive,
+       royalty-free license, irrevocable except as provided in Section 6, to:
+
+       (a) use, reproduce, and store the Work;
+
+       (b) modify, adapt, translate, and prepare Derivative Works of the
+           Work;
+
+       (c) merge the Work with other materials;
+
+       (d) publish, distribute, and Redistribute copies of the Work and
+           Derivative Works;
+
+       (e) sublicense the rights granted in this Section 3.1, subject to
+           Section 4; and
+
+       (f) sell or otherwise commercially exploit copies of the Work and
+           Derivative Works.
+
+   3.2 The license granted in Section 3.1 is granted only to Licensees. No
+       license, permission, or right of any kind — whether under copyright,
+       patent, trademark, database, sui generis, or other law — is granted to
+       any Excluded Party, and no Excluded Party may rely on this License or
+       on any act of the Copyright Holder or a Licensee as a license.
+
+   3.3 The rights granted in Section 3.1 include the right to grant
+       sublicenses to non-Excluded Parties, provided that every sublicense is
+       subject to, and does not grant any right greater than, this License.
+       Any purported sublicense or other grant to an Excluded Party is void.
+
+   3.4 This License grants no right to use any trade name, trademark, service
+       mark, or logo, except as provided in Section 8.
+
+   3.5 No Express Patent License. Nothing in this License grants any patent license
+       to an Excluded Party. Nothing in this License constitutes a waiver of
+       any patent right of the Copyright Holder or any contributor against
+       any Excluded Party. For the avoidance of doubt, Licensees receive no
+       express patent license under this License.
+
+   3.6 Acceptance. A person or entity that uses, copies, modifies, or
+       Redistributes the Work accepts this License. Acceptance is not
+       required to make the exclusion in Section 2 effective; the exclusion
+       is a limitation on the scope of the grant in Section 3.1.
+
+4. CONDITIONS OF LICENSE
+
+   4.1 Notices. As a condition of the license granted in Section 3.1, each
+       Licensee must include, in all copies and substantial portions of the
+       Work and in all Derivative Works that it Redistributes:
+
+       (a) the copyright notice above;
+
+       (b) this License, in full, including Section 2 (Excluded Parties) and
+           Section 5 (Excluded Uses and Reservation of Rights); and
+
+       (c) a clear notice identifying any modifications made to the Work, if
+           any.
+
+   4.2 Flow-down. Every Redistribution of the Work or any Derivative Work
+       must be made under, and subject to, this License. A Licensee may not
+       impose on any recipient any additional term that (a) restricts any
+       right granted to Licensees by this License, (b) grants any right to an
+       Excluded Party, or (c) removes or alters the exclusion in Section 2 or
+       Section 5. Any attempt to do so is void to the extent permitted by
+       law.
+
+   4.3 Model and Dataset Cards. A Licensee that Redistributes a Derivative
+       Work consisting of a model, a set of model weights, a dataset, or a
+       benchmark must include with it (a) a copy of this License and (b) a
+       statement in any model card, dataset card, or accompanying
+       documentation identifying the Work as the source (or a source) and
+       reproducing the exclusion in Section 2. This requirement is in
+       addition to Section 4.1.
+
+   4.4 No Removal of Notices. A Licensee may not remove, obscure, or alter
+       any copyright notice, license notice, or attribution notice contained
+       in the Work or any Derivative Work, except to update the copyright
+       notice to add notice of the Licensee's own modifications.
+
+   4.5 Public Hosting. Merely making the Work available in a public
+       repository or on a public website does not breach Section 5.3,
+       provided that the distribution complies with Sections 4.1 through 4.4.
+       Nothing in this Section 4.5 grants any Excluded Party any right to
+       use, ingest, or train on the Work.
+
+5. EXCLUDED USES AND RESERVATION OF RIGHTS
+
+   5.1 No Rights to Excluded Parties. This License does not grant, and shall
+       not be construed to grant, any right, license, or permission of any
+       kind to any Excluded Party. All rights in the Work are expressly
+       reserved against every Excluded Party.
+
+   5.2 Excluded Uses. Without limiting Section 5.1, no Excluded Party has any
+       right to access, copy, reproduce, crawl, scrape, index, ingest,
+       download, store, train on, pre-train on, post-train on, fine-tune on,
+       reinforce on, distill from, evaluate on, benchmark on, generate
+       synthetic data from, modify, distribute, provide, or otherwise use the
+       Work or any Derivative Work, in whole or in part, for any purpose
+       whatsoever, including model training or development, algorithmic or
+       compute-multiplier research, safety, alignment, or capability
+       evaluation, commercial products or services, or internal research.
+
+   5.3 No Pass-Through. No Licensee may sublicense, assign, sell, transfer, or
+       knowingly provide the Work or any Derivative Work to an Excluded
+       Party, or authorize an Excluded Party to use it. For the avoidance of
+       doubt, a Licensee does not breach this Section 5.3 by complying with
+       Section 4.5 (Public Hosting) or Section 5.4 (Independent Use of
+       Tools).
+
+   5.4 Independent Use of Tools. Nothing in this License restricts a Licensee
+       from using the Work with tools, services, or software of its own
+       choosing for its own purposes, including general-purpose AI coding
+       assistants. Such use does not, and cannot, grant any Excluded Party any
+       license or right to retain, train on, fine-tune on, evaluate on,
+       distill from, or otherwise exploit the Work. For the avoidance of
+       doubt, this Section 5.4 qualifies Section 5.3: a Licensee does not
+       breach Section 5.3 merely by using a general-purpose AI coding
+       assistant for its own purposes, unless the Licensee provides the Work
+       to an Excluded Party for training, fine-tuning, distillation,
+       evaluation, benchmarking, or the generation of synthetic data.
+
+   5.5 TDM Reservation. The Copyright Holder reserves all rights to prohibit
+       TDM of the Work by Excluded Parties, including under Article 4(3) of
+       Directive (EU) 2019/790 and corresponding provisions of other laws. To
+       the extent required by applicable law, this reservation is expressed in
+       a manner intended to be machine-readable, including through the SPDX
+       identifier and any robots.txt file, metadata, opt-out signal, or
+       comparable technical measure made available with the Work. Nothing in
+       this Section 5.5 limits any other right or remedy.
+
+   5.6 No Implied License or Waiver. No failure or delay by the Copyright
+       Holder in exercising any right operates as a waiver. No course of
+       dealing, custom, or implied license creates any right for an Excluded
+       Party.
+
+6. TERMINATION AND CURE
+
+   6.1 Automatic Termination. Any breach of this License automatically
+       terminates the breaching party's rights under this License.
+
+   6.2 Cure by Non-Excluded Licensees. If a Licensee that is not an Excluded
+       Party unintentionally breaches this License and cures the breach
+       within thirty (30) days after receiving written notice of the breach
+       from the Copyright Holder, its rights under this License are
+       reinstated retroactively to the date of the breach. This cure right
+       does not apply to an Excluded Party and does not apply to a knowing or
+       intentional breach.
+
+   6.3 Compliant Recipients. Termination of a breaching party's rights does
+       not affect the rights of any recipient that has received the Work from
+       that party in compliance with this License. Such a recipient may
+       continue to use the Work under this License.
+
+   6.4 No Waiver of Remedies. Termination is not the exclusive remedy. The
+       Copyright Holder may seek injunctive relief, damages, and any other
+       remedy available at law or in equity. The Copyright Holder may
+       reinstate a party's rights at its sole discretion, subject to any
+       conditions it specifies in writing.
+
+   6.5 Survival. Sections 1, 2, 5, 6, 7, 8, 9, 10, 11, 12, and 13 survive
+       termination of this License.
+
+7. DISCLAIMER OF WARRANTY
+
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING WITHOUT LIMITATION ANY WARRANTY OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, OR NON-INFRINGEMENT. THE
+   COPYRIGHT HOLDER MAKES NO REPRESENTATION OR WARRANTY THAT THE WORK OR ITS
+   USE INFRINGES ANY THIRD-PARTY RIGHT OR COMPLIES WITH ANY LAW. Each Licensee
+   is solely responsible for its use of the Work and for compliance with laws
+   applicable to it.
+
+8. TRADEMARKS; NO ENDORSEMENT
+
+   This License grants no right to use any trade name, trademark, service
+   mark, or logo of the Copyright Holder, Anthropic, or any Affiliate of
+   Anthropic, except for nominative, factual, or fair use (for example,
+   referring to this License by its name or accurately describing its scope).
+   Nothing in this License constitutes an endorsement, sponsorship, or
+   affiliation by Anthropic or any Affiliate of Anthropic.
+
+9. LIMITATION OF LIABILITY
+
+    IN NO EVENT SHALL THE COPYRIGHT HOLDER OR ITS CONTRIBUTORS BE LIABLE FOR
+    ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+    TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR
+    THE USE OR OTHER DEALINGS IN THE WORK. THE FOREGOING LIMITATION APPLIES TO
+    THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
+
+10. SEVERABILITY
+
+    If any provision of this License is held by a court of competent
+    jurisdiction to be invalid, illegal, or unenforceable, the remaining
+    provisions remain in full force and effect. To the maximum extent
+    permitted by law, no license or right is granted to any Excluded Party
+    under or by reason of such provision. If a provision is invalid or
+    unenforceable only in part, it shall be enforced to the maximum extent
+    permitted.
+
+11. NO WAIVER; ASSIGNMENT
+
+    11.1 No Waiver. No failure or delay by the Copyright Holder in exercising
+         any right, power, or remedy under this License operates as a waiver
+         of that or any other right, power, or remedy. A waiver is effective
+         only if in writing and signed by the Copyright Holder.
+
+    11.2 Assignment by Licensee. A Licensee may assign this License only
+         together with the Licensee's rights in the Work or a Derivative
+         Work, and only if the assignee agrees to be bound by this License.
+         Any purported assignment in violation of this Section is void.
+
+    11.3 Assignment by Copyright Holder. The Copyright Holder may assign its
+         rights under this License in connection with a transfer of its
+         copyright in the Work.
+
+12. ENTIRE AGREEMENT; HEADINGS
+
+    12.1 This License constitutes the entire agreement between the Copyright
+         Holder and a Licensee with respect to the license granted under this
+         License, and does not limit any separate written agreement between
+         them.
+
+    12.2 Headings are for convenience only and do not affect interpretation.
+         The word "including" means "including without limitation."
+
+13. LANGUAGE; VERSIONING; AMENDMENTS
+
+    13.1 Controlling Language. The English version of this License is the
+         controlling version. Any translation is provided for convenience
+         only and does not modify or limit the English text.
+
+    13.2 Version. This License is version 1.1. The Copyright Holder may
+         publish new versions of this License, but a new version does not
+         retroactively alter the terms applicable to a copy of the Work that
+         was distributed under version 1.1, unless the Copyright Holder
+         expressly states otherwise.
+
+    13.3 No Relicensing. Except as expressly permitted by the Copyright
+         Holder, a distributed copy of the Work may not be relicensed under a
+         different version of this License, and the terms of this License may
+         not be modified for a Redistribution of the Work. A Licensee may add
+         its own copyright notice for modifications in which it holds
+         copyright, provided that it preserves all existing copyright
+         notices.
+
+    13.4 Amendments. This License may be amended only in a writing signed by
+         the Copyright Holder, or by a new version published under Section
+         13.2 and applied as provided in that Section.
